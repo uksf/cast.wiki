@@ -4,13 +4,13 @@ The Main UI page is broken down into smaller widgets built on panes that can be 
 
 * [Menus](#menus)
 * [IDFP](#IDFP)
-* Atmosphere
-* Friendly Position
-* Create Target
-* Fire Mission Selection
-* Clock
+* [Atmosphere](#Atmosphere)
+* [Friendly Position](#Friendly-Position)
+* [Create Target](#Create-Target)
+* [Fire Mission Selection](#Fire-Mission-Selection)
+* [Clock](#Clock)
   
-   ↳  Clock Settings
+   ↳  [Clock Settings](#Clock-Settings)
 * Notes
 * Target List
 * Fire Missions
@@ -164,5 +164,132 @@ Refers the the [selected system](#System) from the menus.
 
 ## Charge
 
-#Atmosphere
+A selected checkbox will force the selected charge to be used for any caluclated fire missions using that IDFP
+
+## Trajectory
+
+Selected trajectory used for the IDFP's firemissions
+
+* High - High angle attack > 800 mils
+* Low - Low angle attack < 800 mils
+* Direct - Maximum charge direct firing
+
+> [!WARNING]
+> If the artillery system has been changed, ensure the any forced selected charge or trajectroy is available to the system.
+
+## Add/Update and Remove IDFP
+
+The Add/Update button will either update the selected Named IDFP with the current settings or Add a new IDFP with the selected name and settings. This will then add a new entry to the IDFP selection listbox.
+
+Remove will only remove the selected IDFP if it exists. This will also remove it's fire missions
+
+## IDFP selection
+
+<img width="382" height="126" alt="image" src="https://github.com/user-attachments/assets/c651e059-d020-4f8d-a3d5-20c2213e1174" />
+
+Select IDFP(s) to be used to calculate fire missions from
+
+Multiple IDFPs can be selected that will calculate a fire mission for each target in turn
+
+<img width="376" height="130" alt="image" src="https://github.com/user-attachments/assets/9284baed-b5bd-4947-b862-2e9a4e03347f" />
+
+# Atmosphere
+
+<img width="381" height="264" alt="image" src="https://github.com/user-attachments/assets/45edee96-75ed-4c35-bf7a-c3e6b84dadf2" />
+
+Input the settings from the Kestrel 5000
+
+Each setting that's changed will bolden the label next to it. Pressing "Return" or "Tab" will save and apply the values.
+
+> [!IMPORTANT]
+> Atmosphere changes will change for all logged on users
+
+The Dynamic wind checkbox will calculate fire missions with the set wind magnitude but return the corrections in caluclated fire missions for full crosswinds/head/tailwinds. Gunners can adjust as necessary for the direction of the wind at that time. Useful if the wind has no constant direction
+
+# Friendly Position
+
+<img width="382" height="144" alt="image" src="https://github.com/user-attachments/assets/e263a0d2-6522-4a96-9892-aba40d625590" />
+
+Currently has not much functionality.
+
+Similar to IDFPs, friendly positions can be made and updated using the Add/Update button. Height can be obtained from the terrain height map with "Return" or "Tab" on the position entry boxes.
+
+Dispersion refers to the total radius of the Friendlies. When this is shown on the map it's shown as a grid square.
+
+# Create Target
+
+<img width="442" height="152" alt="image" src="https://github.com/user-attachments/assets/4091a075-27eb-44f2-b099-5b2bc2c5854b" />
+
+Select that target prefix
+
+* LR - Pre-planned
+* XY - Target of opportunity
+* FPF - Final protective fire
+
+The box next to the prefix can take 3 characters but it's meant to correspond to the target series and index. IE 00-ZZ which decends from 0-9,A-Z. Each added target will decend the index to the next target
+
+Position is set to run either with 8 figure or 10 figure grids "Return" and "Tab" will add the height to the height field of a height map is loaded.
+
+The Add button will send the designated target with the current fire mission selection settings to the target list
+
+# Fire Mission Selection
+
+<img width="441" height="198" alt="image" src="https://github.com/user-attachments/assets/c0b410a9-56f5-4d12-ab7c-e11f10c62e6e" />
+
+## Effect
+
+Desired effect of the fire mission, only used to highlight the type of mission required, only used for display purposes.
+
+## Dispersion
+
+Width and depth of fire mission. This is in the form of a diameter/total span of the mission. IE from right to left, far to near.
+
+## Length
+
+How long should the fire mission last, only used for display purposes.
+
+## Condition
+
+When should the fire mission begin, Fire when ready, a callsigns call to fire or "Time". This will open another box with the current time, select a time to display in the fire missions.
+
+Selecting a target to edit will add an update button to change the selection fire missions it will also change the fields to the current settings attached to the target
+
+<img width="644" height="245" alt="image" src="https://github.com/user-attachments/assets/e0b96ccb-9000-44a9-8fcc-ebd8b9b3d590" />
+
+Selection two targets will display the grouped fire mission display
+
+<img width="620" height="404" alt="image" src="https://github.com/user-attachments/assets/62c39d34-236d-4172-a7b4-89ea76f4a624" />
+
+> [!TIP]
+> Right clicking target 1 and target 2 will also let you reverse targets
+
+Grouped fire missions have their own effects and a spacing which specifies how spread rounds should be, a creeping barrage also has a width field which specifies how wide the barrage mission should be
+
+<img width="313" height="162" alt="image" src="https://github.com/user-attachments/assets/7677b78a-4c44-4a76-ba68-baf1d3df61c5" />
+
+Selecting more than two fire missions hides the grouped fire missions again. Pressing Update will update all selected fire missions.
+
+<img width="443" height="313" alt="image" src="https://github.com/user-attachments/assets/6d4a4636-64ba-401c-bc4c-73914cb7441e" />
+
+# Clock
+
+<img width="431" height="476" alt="image" src="https://github.com/user-attachments/assets/d5206efd-4c4d-41d8-b73f-e4b97dbc2c59" />
+
+The clock is set to GMT for all users
+
+Inserting a number into the Splash Offset and pressing "Return" will add an additional second hand that lags behind the actual second hand. When the offset second hand reaches the position of the main second hand when a mission starts, splash would occur.
+
+<img width="425" height="473" alt="image" src="https://github.com/user-attachments/assets/2d9157bc-a699-4cb8-9b22-3611795fa7e1" />
+
+the "Popout" button adds a clock overlay that will cover any screen including ArmA
+
+<img width="836" height="918" alt="image" src="https://github.com/user-attachments/assets/cfde03f9-d036-4cc0-8724-1c3256061859" />
+
+The clock can't be made semi transparent so the face appears as many concentric circles (sorry limitation of Tk)
+
+Closing the clock can be done by "right clicking" on a solid part of the clock (you can click through the clock so don't shoot someone by accident) and pressing close
+
+<img width="452" height="444" alt="image" src="https://github.com/user-attachments/assets/c46613b9-ddb9-48cc-8e18-f81038d9844c" />
+
+# Clock Settings
 
