@@ -90,6 +90,11 @@ This refers to /data/1/maps/**map**/**map**/scale/x/y.webp
 
 It is the map number(s) we need to skim the images. In this case 3 and 3
 
+Other options in Terrain open up parts of a terrain.
+
+> [!Note]
+> Reopening CAST will prompt you to load the last terrain, by default this is for both the heights and map images
+
 ## Settings
 <img width="178" height="104" alt="image" src="https://github.com/user-attachments/assets/b3d6891e-a6d3-41b9-9bbe-c3acf36d9a34" />
 
@@ -135,14 +140,29 @@ Displays your current version of CAST
 
 This refers to the name used for the positions of the guns. The name is referenced on the Fire missions widget and the map.
 
-The dropdown allows you to select the different IDFPs. When "Name" is bold pressing **Return** will query the Name entry to the listed IDFPs, if it exist all IDFP settings will fill out with it's details
+The dropdown allows you to select the different IDFPs. When "Name" is bold pressing *Return* or *Tab* will query the Name entry to the listed IDFPs, if it exist all IDFP settings will fill out with it's details
 
 <img width="379" height="215" alt="image" src="https://github.com/user-attachments/assets/82bcd924-b08c-4605-be0b-030781690e9c" />
-<img width="379" height="215" alt="image" src="https://github.com/user-attachments/assets/ec8dbf34-16c3-4396-a20b-f2b58a3b244d" />
+<img width="382" height="217" alt="image" src="https://github.com/user-attachments/assets/9616bb20-92c5-43e0-ae6c-6479286661d0" />
 
 > [!NOTE]
 > Any adjustments made to the IDFP needs to be updated by pressing the Add/Update button
 
+## IDFP Position
 
+10 Figure grid (5,5) of the IDFP.
 
+> [!NOTE]
+> If a terrain height map is [loaded](#Add), pressing *Return* or *Tab* will autofill the height field to the ground level of the position
+
+## IDFP System
+
+Refers the the [selected system](#System) from the menus.
+
+> [!NOTE]
+> The system menu can be accessed by right-clicking on the label
+
+## Charge
+
+#Atmosphere
 
