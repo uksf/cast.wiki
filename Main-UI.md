@@ -11,10 +11,10 @@ The Main UI page is broken down into smaller widgets built on panes that can be 
 * [Clock](#Clock)
   
    ↳  [Clock Settings](#Clock-Settings)
-* Notes
-* Target List
-* Fire Missions
-* Status Bar
+* [Notes](#Notes)
+* [Target List](#Target-List)
+* [Fire Missions](#Fire-Missions)
+* [Status Bar](#Status-Bar)
 
 ***
 
@@ -279,6 +279,8 @@ The clock is set to GMT for all users
 
 Inserting a number into the Splash Offset and pressing "Return" will add an additional second hand that lags behind the actual second hand. When the offset second hand reaches the position of the main second hand when a mission starts, splash would occur.
 
+If a target has been calculated, entering the desingated name of the target in the Splash Offset field with use it's calculated Time of Flight as the offset.
+
 <img width="425" height="473" alt="image" src="https://github.com/user-attachments/assets/2d9157bc-a699-4cb8-9b22-3611795fa7e1" />
 
 the "Popout" button adds a clock overlay that will cover any screen including ArmA
@@ -293,3 +295,63 @@ Closing the clock can be done by "right clicking" on a solid part of the clock (
 
 # Clock Settings
 
+<img width="171" height="215" alt="image" src="https://github.com/user-attachments/assets/980b5667-358d-44fe-a002-76426ed65b9d" />
+
+Here you can change the settings of the clock, press "Return" to apply them. Settings are saved across sessions
+
+> [!TIP]
+> The popout button will display the settings next to the clock to observe your changes
+
+# Notes
+
+<img width="449" height="503" alt="image" src="https://github.com/user-attachments/assets/af629798-42cc-4f97-9cf3-026b3bbe77ba" />
+
+
+Here you can write notes from incoming fire missions before filling out the targets and fire mission requested
+
+pressing "Return" will save the current typed notes
+
+# Target List
+
+<img width="524" height="748" alt="image" src="https://github.com/user-attachments/assets/cb080d32-f993-467c-a4ab-60f46db9a199" />
+
+Added targets are displayed in these lists for each fire mission prefix.
+
+> [!TIP]
+> If you forget where a target is pointed, hover over the number of the target and the target position and height will be displayed on the [Status Bar](#Status-Bar)
+
+There are four columns of checkboxes that are shown in pairs. In each pair, the left one is the edit checkbox (greyed out unless Enable Target Edit is selected in the [Settings menu](#Settings)) and the right one queues up a target to be calculated if the "Calculate" button is pressed.
+
+If you have a target series with more than one indexxed target, the right most columns will display checkboxes for those individual targets, the left most checkboxes with the indicated series number will select all indexxed targets with that specified series.
+
+<img width="151" height="153" alt="image" src="https://github.com/user-attachments/assets/5c835889-e1c6-4ee6-bbd2-d132040e29a0" />
+
+Right-Clicking a target will display the following options:
+
+<img width="289" height="182" alt="image" src="https://github.com/user-attachments/assets/35064f5c-6928-4de0-9537-c806ca9b88d0" />
+
+* Copy Grid - Copies the grid to be used in ArmA, Drone Slew to Grid.
+* Clock Splash Offset - If calculated - Copies the target designation to the clock splash offset and sets it to the time of flight
+* Delete Fire Mission - Deletes the target and the fire mission
+
+The Calculate button will begin to calculate the fire missions one after the other if one of the IDFPs are selected from the [IDFP selection](#IDFP-selection)
+
+# Fire Missions
+
+<img width="502" height="892" alt="image" src="https://github.com/user-attachments/assets/a57920ea-ec85-4f79-9141-02377ac9d0d8" />
+
+Displays the calculated fire missions for each IDFP.
+
+Right click on the IDFP's tab to have the option of popping out the IDFP
+
+<img width="507" height="99" alt="image" src="https://github.com/user-attachments/assets/8b5cae13-e875-4b5a-8102-45914ab1f889" />
+
+# Status Bar
+
+<img width="948" height="46" alt="image" src="https://github.com/user-attachments/assets/6ac50776-02dc-4a17-805b-230a7f2b3a01" />
+
+The Status bar is used to know what CAST is doing. The leftmost side has the status messages. The right most side has a progress bar. In the centre right is a readback for target readbacks.
+
+Double clikcing the status messages will open the status log. This displays the status messages from all users and is mainly used for debugging
+
+<img width="949" height="178" alt="image" src="https://github.com/user-attachments/assets/00855df8-5490-4cee-a07e-3316d42fb14b" />
