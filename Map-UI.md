@@ -39,6 +39,11 @@ Uses the IDFP Selection, chooses only one target from the list to calulate the f
 
 Lets you change the size of the map markers
 
+To open more than one map in a separate window, right click on the "Maps" Tab and open a popout map
+
+<img width="286" height="101" alt="image" src="https://github.com/user-attachments/assets/cff20e1d-4830-496e-aeab-94b1b748b09b" />
+
+Interacting between maps is easy, as long as the other maps do not have a current selection, adding a snapshot or fire mission can be done by clicking on any of the maps, regardless from which map the Target/snapshot context window opened from.
 
 ***
 
