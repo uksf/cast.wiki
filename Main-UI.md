@@ -58,7 +58,7 @@ To export a terrain:
 * Create new folders for C:/arma3/terrain
 * Copy, Paste and run the following into the debug console
 
->     ([] spawn {if (!canSuspend) exitWith { "Must be spawned!" };
+>     [] spawn {if (!canSuspend) exitWith { "Must be spawned!" };
 >  
 >     "bate" callExtension ["new", []];
 >
@@ -72,7 +72,7 @@ To export a terrain:
 >         progressLoadingScreen (_x / _worldsize);
 >     };
 >     "bate" callExtension ["end", []];
->     endLoadingScreen;})`
+>     endLoadingScreen;}
 
 * Once the the script has finished running you should find a text file in C:/arma3/terrain/. This is the exported terrain
 
